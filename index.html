@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+        integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX"
+        crossorigin="anonymous">
+    <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Simple E-Commerce Project</title>
+</head>
+<body>
+
+    <div class="announcement-bar">
+      <div class="container text-center">
+        <i class="bi bi-truck"></i> Free shipping on orders over $75
+      </div>
+    </div>
+  
+    <nav class="navbar navbar-expand-lg sticky-top store-navbar">
+      <div class="container">
+        <a class="navbar-brand" href="#"><span class="brand-mark">A</span> Atelier</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+            <li class="nav-item"><a class="nav-link" href="#products">Shop</a></li>
+            <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="#features">Why Us</a></li>
+          </ul>
+          <div class="d-flex align-items-center gap-2 mt-3 mt-lg-0">
+            <button class="btn btn-icon" id="search-toggle" aria-label="Search"><i class="bi bi-search"></i></button>
+            <button class="btn btn-cart position-relative" data-bs-toggle="offcanvas" data-bs-target="#cartDrawer">
+              <i class="bi bi-bag"></i>
+              <span id="cart-count" class="cart-badge">0</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </nav>
+  
+    <div class="search-bar-wrapper" id="search-bar">
+      <div class="container">
+        <div class="search-inner">
+          <i class="bi bi-search"></i>
+          <input type="text" id="search-input" placeholder="Search products..." autocomplete="off">
+          <button class="search-close" id="search-close" aria-label="Close search"><i class="bi bi-x-lg"></i></button>
+        </div>
+      </div>
+    </div>
+  
+    <header class="store-hero">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6 text-center text-lg-start">
+            <div class="hero-eyebrow mb-3"><span class="dot"></span> New arrivals — Spring 2026</div>
+            <h1 class="hero-title mb-4">Curated essentials<br>for the <span class="text-emphasis">modern life</span>.</h1>
+            <p class="hero-sub mb-4">We hand-pick every product. No noise, no clutter — just things that last, look good, and work.</p>
+            <div class="d-flex gap-3 justify-content-center justify-content-lg-start flex-wrap mb-4">
+              <a href="#products" class="btn btn-primary-custom px-4">Shop Collection <i class="bi bi-arrow-right ms-1"></i></a>
+              <a href="#features" class="btn btn-outline-custom px-4">Why Atelier</a>
+            </div>
+            <div class="trust-row d-flex gap-4 justify-content-center justify-content-lg-start flex-wrap">
+              <div class="trust-item"><i class="bi bi-star-fill text-warning"></i> <span><strong>4.9</strong> · 10k+ reviews</span></div>
+              <div class="trust-item"><i class="bi bi-shield-check"></i> <span>Secure checkout</span></div>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="hero-visual">
+              <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=800&q=80" alt="Featured product">
+              <div class="hero-visual-card">
+                <div class="small text-muted-custom">Featured</div>
+                <div class="fw-bold">Minimal Watch</div>
+                <div class="text-emphasis fw-bold">$129.00</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+  
+    <section class="trust-banner" id="features">
+      <div class="container">
+        <div class="row g-4 text-center">
+          <div class="col-6 col-md-3">
+            <i class="bi bi-truck trust-icon"></i>
+            <div class="trust-title">Free Shipping</div>
+            <div class="trust-sub">Orders over $75</div>
+          </div>
+          <div class="col-6 col-md-3">
+            <i class="bi bi-arrow-counterclockwise trust-icon"></i>
+            <div class="trust-title">14-Day Returns</div>
+            <div class="trust-sub">No questions asked</div>
+          </div>
+          <div class="col-6 col-md-3">
+            <i class="bi bi-shield-lock trust-icon"></i>
+            <div class="trust-title">Secure Payment</div>
+            <div class="trust-sub">256-bit SSL</div>
+          </div>
+          <div class="col-6 col-md-3">
+            <i class="bi bi-headset trust-icon"></i>
+            <div class="trust-title">24/7 Support</div>
+            <div class="trust-sub">Real humans</div>
+          </div>
+        </div>
+      </div>
+    </section>
+  
+    <main class="store-section" id="products">
+      <div class="container">
+        <div class="section-header text-center">
+          <h2 class="section-title">The Collection</h2>
+          <p class="section-sub">Curated, quality-first, nothing extra</p>
+        </div>
+        <div class="d-flex flex-wrap gap-2 justify-content-center mb-5" id="filter-buttons">
+          <button class="btn btn-filter active" data-filter="all">All</button>
+          <button class="btn btn-filter" data-filter="electronics">Electronics</button>
+          <button class="btn btn-filter" data-filter="clothing">Clothing</button>
+          <button class="btn btn-filter" data-filter="accessories">Accessories</button>
+        </div>
+        <div class="row g-4" id="product-grid"></div>
+        <div class="text-center mt-5 empty-state d-none" id="empty-state">
+          <i class="bi bi-search"></i>
+          <h4 class="mt-3">No products found</h4>
+          <p class="text-muted-custom">Try a different search or category.</p>
+        </div>
+      </div>
+    </main>
+  
+    <section class="store-section store-section-light" id="about">
+      <div class="container">
+        <div class="row g-5 align-items-center">
+          <div class="col-lg-6">
+            <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=800&q=80" alt="Our studio" class="about-img">
+          </div>
+          <div class="col-lg-6">
+            <div class="section-eyebrow mb-2">Our Story</div>
+            <h2 class="section-title mb-3">Less, but better.</h2>
+            <p class="text-muted-custom mb-4">Atelier was born from a simple idea: too much choice is a burden. We curate a small collection of things that actually matter — tested, loved, and built to last.</p>
+            <div class="d-flex gap-4">
+              <div><div class="stat-number">10k+</div><div class="stat-label">Happy customers</div></div>
+              <div><div class="stat-number">4.9★</div><div class="stat-label">Average rating</div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  
+    <footer class="store-footer">
+      <div class="container">
+        <div class="row g-4 mb-4">
+          <div class="col-md-4">
+            <div class="footer-brand mb-3"><span class="brand-mark">A</span> Atelier</div>
+            <p class="footer-text">Curated essentials for the modern life. Built with care, shipped with love.</p>
+          </div>
+          <div class="col-6 col-md-2">
+            <h6 class="footer-heading">Shop</h6>
+            <ul class="footer-links">
+              <li><a href="#products">All products</a></li>
+              <li><a href="#products">Electronics</a></li>
+              <li><a href="#products">Clothing</a></li>
+              <li><a href="#products">Accessories</a></li>
+            </ul>
+          </div>
+          <div class="col-6 col-md-2">
+            <h6 class="footer-heading">Company</h6>
+            <ul class="footer-links">
+              <li><a href="#about">About</a></li>
+              <li><a href="#">Careers</a></li>
+              <li><a href="#">Press</a></li>
+              <li><a href="#">Contact</a></li>
+            </ul>
+          </div>
+          <div class="col-md-4">
+            <h6 class="footer-heading">Stay in the loop</h6>
+            <p class="footer-text small">Get 10% off your first order.</p>
+            <form class="newsletter-form" onsubmit="event.preventDefault();">
+              <input type="email" placeholder="your@email.com" required>
+              <button type="submit"><i class="bi bi-arrow-right"></i></button>
+            </form>
+          </div>
+        </div>
+        <div class="footer-bottom text-center text-md-start">
+          <span>© 2026 Atelier. All rights reserved.</span>
+        </div>
+      </div>
+    </footer>
+  
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="cartDrawer">
+      <div class="offcanvas-header store-cart-header">
+        <div>
+          <h5 class="offcanvas-title mb-0">Your Cart</h5>
+          <small id="cart-item-count" class="text-muted-custom">0 items</small>
+        </div>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas"></button>
+      </div>
+      <div class="offcanvas-body d-flex flex-column p-0">
+        <div class="shipping-progress">
+          <div class="shipping-text" id="shipping-text">Add $75.00 more for free shipping</div>
+          <div class="progress-track"><div class="progress-fill" id="shipping-fill" style="width: 0%"></div></div>
+        </div>
+        <div id="cart-items" class="flex-grow-1 px-3"></div>
+        <div class="cart-footer-summary p-3">
+          <div class="d-flex justify-content-between mb-2">
+            <span class="text-muted-custom">Subtotal</span>
+            <span id="cart-subtotal">$0.00</span>
+          </div>
+          <div class="d-flex justify-content-between align-items-center mb-3 pt-3 border-top">
+            <strong>Total</strong>
+            <strong class="cart-total-value" id="cart-total">$0.00</strong>
+          </div>
+          <button class="btn btn-primary-custom w-100" id="checkout-btn">Checkout <i class="bi bi-arrow-right ms-1"></i></button>
+        </div>
+      </div>
+    </div>
+  
+    <div class="modal fade" id="quickViewModal" tabindex="-1">
+      <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content quick-view-content">
+          <button type="button" class="btn-close quick-view-close" data-bs-dismiss="modal"></button>
+          <div class="row g-0" id="quick-view-body"></div>
+        </div>
+      </div>
+    </div>
+  
+    <div class="toast-container position-fixed bottom-0 end-0 p-3" id="toast-container"></div>
+
+    <!-- Bootstrap 5.3.9 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-..." crossorigin="anonymous"></script>
+
+    <!-- ملفاتنا -->
+    <script src="js/products.js"></script>
+    <script src="js/main.js"></script>
+    </body>
+</html>
